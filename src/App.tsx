@@ -8,6 +8,7 @@ import { Button } from './components/ui/button';
 import { Separator } from './components/ui/separator';
 import { User, MessageSquare, FileText, Menu, X } from 'lucide-react';
 import patientData from './summary.json';
+import { ApiStatus } from './components/ApiStatus';
 
 function App() {
   const [activeTab, setActiveTab] = useState<'chat' | 'summary'>('chat');
@@ -90,6 +91,11 @@ function App() {
               Patient Summary
             </Button>
           </div>
+        </div>
+
+        <div className="px-4 pb-2">
+          <p className="text-xs text-muted-foreground mb-1">Stack status</p>
+          <ApiStatus />
         </div>
 
         <Separator />
