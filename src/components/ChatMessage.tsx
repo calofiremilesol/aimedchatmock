@@ -14,8 +14,8 @@ export function ChatMessage({ message }: ChatMessageProps) {
     <div className={`flex gap-3 ${isAI ? 'justify-start' : 'justify-end'} mb-4`}>
       {isAI && (
         <Avatar className="w-8 h-8 mt-1">
-          <AvatarFallback className="bg-blue-100">
-            <Bot className="w-4 h-4 text-blue-600" />
+          <AvatarFallback className="bg-primary/10">
+            <Bot className="w-4 h-4 text-primary" />
           </AvatarFallback>
         </Avatar>
       )}
@@ -34,8 +34,8 @@ export function ChatMessage({ message }: ChatMessageProps) {
       
       {!isAI && (
         <Avatar className="w-8 h-8 mt-1">
-          <AvatarFallback className="bg-green-100">
-            <User className="w-4 h-4 text-green-600" />
+          <AvatarFallback className="bg-purple-200">
+            <User className="w-4 h-4 text-purple-700" />
           </AvatarFallback>
         </Avatar>
       )}
